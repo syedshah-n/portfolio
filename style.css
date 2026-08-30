@@ -195,3 +195,15 @@ footer {
     align-items: flex-start;
   }
 }
+/* Download Resume Button Style */
+.contact-links a.btn-download {
+  background: #ffffff;
+  color: var(--primary);
+  font-weight: 600;
+  border: 1px solid #ffffff;
+}
+
+.contact-links a.btn-download:hover {
+  background: #e2e8f0;
+  color: var(--primary);
+}
